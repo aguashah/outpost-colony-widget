@@ -1,6 +1,6 @@
 // OUTPOST// — colony-trading game for Übersicht, same 230 × 314 panel as NOTE//PAD and TETRIS//GRID
 // An original game in the spirit of the 1980s land-grab economy classics: claim land, outfit robots, produce, trade.
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/outpost-colony-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/outpost-colony-widget).
 // No backend: the game runs in the widget. Save: ~/Library/Application Support/STUDYTERM/outpost-save.json · best: outpost-best
 //
 //   Mouse only. You and three AI colonists settle a 7 × 5 grid for 12 months. Each month has four phases:
