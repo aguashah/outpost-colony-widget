@@ -1,5 +1,7 @@
 # ⌂ OUTPOST// — colony-trading game
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=outpost)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 A turn-based economy game in a 230 × 314 desktop widget. You and three AI rivals settle a small frontier grid for 12 months: claim land, put robots to work, survive shortages and out-trade everyone. An original game in the spirit of the 1980s land-grab economy classics. No backend: the whole game runs in the widget.
